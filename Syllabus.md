@@ -1,5 +1,8 @@
 ### General Information
 
+Tuesday/Thursday 9:00-11:50  
+Student Community Center 2103
+
 ### Contact
 
 ##### Instructor
