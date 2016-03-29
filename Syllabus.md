@@ -1,4 +1,6 @@
-### General Information
+
+
+## General Information
 
 Tuesday/Thursday 9:00-11:50  
 Student Community Center 2103
@@ -24,14 +26,23 @@ Student Community Center 2103
 
 
 
-### Course Requirements
+## Course Requirements
 
-### Grade Breakdown
+### Evaluation
+
+
 
 - Homework
 - Exercises
 - Quizes
 - Project
+- Stude
+
+
+### Course Policies
+
+
+
 
 
 ### Course Description (Catalog)

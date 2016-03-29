@@ -1,1 +1,4 @@
-Welcome to the spring-2016 wiki!
+# Coding for Designers Wiki
+
+Welcome to the Spring 2016 wiki!
+
