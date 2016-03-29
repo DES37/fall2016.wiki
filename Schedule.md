@@ -6,23 +6,20 @@ Introductions, Syllabus, Student Survey
 
 ##### March 31
 
-###### Prepare
-
-Watch: [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
-
-Read: Processing Handbook Ch 1-3
-
-Preview: [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
-
-###### Submit
-
-Due: [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
-
-Due/Share: [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
-
 ###### Topic
 
 Introduction to Processing
+
+###### Prepare
+
+- Watch: [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
+- Read: Processing Handbook Ch 1-3
+- Preview: [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
+
+###### Submit
+
+- Due: [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
+- Due+Share: [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1N0wev1PCUOE4lZm5L1I3O85Qpz8D1SSKMJaiZ5R5LWU/edit?usp=sharing)
 
 ## Week 2
 
