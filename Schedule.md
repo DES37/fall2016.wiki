@@ -1,56 +1,62 @@
 ## Week 1
 
-###### March 29
+##### March 29
 
-###### March 31
+Introductions, Syllabus, Student Survey
+
+##### March 31
+
+###### Prepare
+
+Watch: [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
+
+Read: Processing Handbook Ch 1-3
+
+Preview: [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
+
+###### Submit
+
+Due: [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
+
+Due/Share: [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
+
+###### Topic
+
+Introduction to Processing
 
 ## Week 2
 
-###### April 5
-
-###### April 7
+Topic: Variables, Conditionals
 
 ## Week 3
 
-###### April 12
-
-###### April 14
+Topic: Loops
 
 ## Week 4
 
-###### April 19
-
-###### April 21
+Topic: Random, Transform
+Generative Design
+Push/Pop
 
 ## Week 5
 
-###### April 26
-
-###### April 28
+Topic: Interactivity, Functions
 
 ## Week 6
 
-###### May 3
-
-###### May 5
+Topic: Arrays
 
 ## Week 7
 
-###### May 10
-
-###### May 12
+Topic: Objects
 
 ## Week 8
 
-###### May 17
-
-###### May 18
+Topic: More Arrays and Objects, Typography
 
 ## Week 9
 
-###### May 24
-
-###### May 26
+Topic: Images, AV
 
 ## Week 10
 

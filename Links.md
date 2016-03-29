@@ -1,15 +1,15 @@
 Official Links
 --------------
 
-- [Processing](https://processing.org/) / 
-[Reference](https://processing.org/reference/)
+- [Processing](https://processing.org/) + 
+[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/)
 
 
 Books
 -----
 
-- [Learning Processing](http://learningprocessing.com/) by [Dan Shiffman](http://shiffman.net/) / [Videos](http://learningprocessing.com/videos/) / [Examples](http://learningprocessing.com/examples/)
-- [The Nature of Code](http://natureofcode.com/book/book/) / [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) 
+- [Learning Processing](http://learningprocessing.com/) by [Dan Shiffman](http://shiffman.net/) + [Videos](http://learningprocessing.com/videos/) / [Examples](http://learningprocessing.com/examples/)
+- [The Nature of Code](http://natureofcode.com/book/book/) + [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) 
 
 
 Videos
@@ -17,6 +17,7 @@ Videos
 
 - [Processing Live Hour of Code](https://youtu.be/27OPaNaeXMA)
 - [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
+- [How To Draw With Code | Casey Reas](https://youtu.be/_8DMEHxOLQE)
 
 
 Help
