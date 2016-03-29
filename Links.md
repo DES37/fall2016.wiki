@@ -1,24 +1,22 @@
-Official
---------
+Official Links
+--------------
 
-- [Processing](https://processing.org/)
+- [Processing](https://processing.org/) / 
+[Reference](https://processing.org/reference/)
 
 
 Books
 -----
 
-- [Learning Processing](http://learningprocessing.com/) by [Dan Shiffman](http://shiffman.net/)
-- [The Nature of Code](http://natureofcode.com/book/book/) / [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples)
-
+- [Learning Processing](http://learningprocessing.com/) by [Dan Shiffman](http://shiffman.net/) / [Videos](http://learningprocessing.com/videos/) / [Examples](http://learningprocessing.com/examples/)
+- [The Nature of Code](http://natureofcode.com/book/book/) / [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) 
 
 
 Videos
 ------
 
 - [Processing Live Hour of Code](https://youtu.be/27OPaNaeXMA)
-- [Learning Processing Videos](http://learningprocessing.com/videos/)
-
-- [https://vimeo.com/channels/debugging](https://vimeo.com/channels/debugging)
+- [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
 
 
 Help
@@ -45,15 +43,4 @@ Inspiration
 - [DevArt](https://devart.withgoogle.com/)
 - [Creative Applications Network](http://www.creativeapplications.net/)
 - [Eyeo Festival](http://eyeofestival.com/)
-
-
-
-
-Design
-------
-
 - [Hi-Fructose](http://hifructose.com/)
-
-
-Resources
----------
