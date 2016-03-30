@@ -45,3 +45,9 @@ Inspiration
 - [Creative Applications Network](http://www.creativeapplications.net/)
 - [Eyeo Festival](http://eyeofestival.com/)
 - [Hi-Fructose](http://hifructose.com/)
+
+
+Design
+------
+
+- [Google Design @ Medium](https://medium.com/google-design)
