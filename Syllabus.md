@@ -20,6 +20,9 @@ Student Community Center 2103
 
 **Charlie Yuanzheng Liu** ([yzhliu@ucdavis.edu](mailto:yzhliu@ucdavis.edu))
 
+###### Questions
+
+Please use [Piazza](https://piazza.com/ucdavis/spring2016/des37/home) for general questions about course material. Students are also encouraged to use it a discussion forum.
 
 #### Course description
 
