@@ -1,4 +1,4 @@
-# Coding for Designers Wiki
+# Coding for Designers // Wiki
 
 Welcome to the Spring 2016 wiki!
 
