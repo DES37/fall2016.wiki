@@ -44,7 +44,7 @@ This course is a combination of lecture/discussion and studio/workshop. There ar
 #### Required Text
 
 - [Processing: A Programming Handbook for Visual Designers and Artists
-(Second Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry
+(Second Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry / available to campus users [electronically](http://ieeexplore.ieee.org/servlet/opac?bknumber=7008153)
 
 #### Supplies
 
