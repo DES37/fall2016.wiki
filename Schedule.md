@@ -25,6 +25,16 @@ Introduction to Processing
 
 Topic: Variables, Conditionals
 
+##### April 5
+
+Due: paper sketch for Ex1
+
+##### April 7
+
+###### Submit
+
+Due+Present: Ex1
+
 ## Week 3
 
 Topic: Loops
