@@ -21,19 +21,25 @@ Introduction to Processing
 - Due: [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
 - Due+Share: [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1N0wev1PCUOE4lZm5L1I3O85Qpz8D1SSKMJaiZ5R5LWU/edit?usp=sharing)
 
+###### Assigned
+
+- [EX 1: Draw It!](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
+
 ## Week 2
 
 Topic: Variables, Conditionals
 
 ##### April 5
 
-Due: paper sketch for Ex1
+###### Submit
+
+Due: paper sketch for EX 1
 
 ##### April 7
 
 ###### Submit
 
-Due+Present: Ex1
+Due+Critique: EX 1
 
 ## Week 3
 
