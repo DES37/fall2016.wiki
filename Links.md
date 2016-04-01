@@ -18,6 +18,8 @@ Videos
 - [Processing Live Hour of Code](https://youtu.be/27OPaNaeXMA)
 - [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
 - [How To Draw With Code | Casey Reas](https://youtu.be/_8DMEHxOLQE)
+- [2D Animation & Interaction (The Imaginary Institute)](https://imaginary-institute.com/scheduleenroll.php) / [Technical Reports](https://imaginary-institute.com/resources.php)
+- [Processing Tutorials](https://vimeo.com/album/2265325) [[alternative link](http://www.plethora-project.com/education/2011/09/12/processing-tutorials/)]
 
 
 Help
