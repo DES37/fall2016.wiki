@@ -74,16 +74,31 @@ You will receive feedback on your progress in the form of grades, verbal critiqu
 * Realization (visual organization/gestalt/quality, craft)
 * Communication (participation, attitude, written and verbal)
 
-
 ### Course Work
 
 #### Protocol
 
-All paper-based work must have your __last name, first name, DES 37__ in the upper right corner // Save backups of all digital files // See exercise/assignment descriptions as to guidelines for naming digital folders and files // Cite all copyright all the time.
+- All papers must have your __last name, first name, DES 37__ in the _top right corner_. Multipage documents must be stapled. 
+- See exercise/assignment descriptions as to guidelines for naming digital folders and files. Save backups of all digital files.
 
-All papers must have your last name, first name, DES 37 in the top right corner. Multipage documents must be stapled. High quality layouts are required with each assignment.
 
 #### Assignments
+
+##### {EXERCISES and HOMEWORK}
+
+Homework is due at the start of class and is to be submitted on paper.
+
+Code exercises are not accepted late and are due at the beginning of class unless otherwise noted. High quality layouts are required with each exercise. Exercises are to be completed individually.
+
+##### {CRITIQUES AND PRESENTATIONS}
+
+Critiques require an organized presentation of process with visual samples (Keynote, Powerpoint, pdf, Prezi, etc). Critiques are meant to push you further in your thinking, exploration, and development of ideas. We will have critiques often so be prepared to talk about your work. You will be expected to express your ideas. You will gain experience organizing your thoughts and visual materials in a professional manner for presentation and discussion. As part of your project grade, you will be evaluated on the quality of your presentations.
+
+At each critique you will complete peer evaluations for 2-3 classmates. This guarantees feedback for each student in addition to my comments. The evaluations are included in your assignment grade. Even if you are not finished with your assignment, you are expected to attend the critique, celebrate the work of the other students and provide critical feedback. _Never miss (or arrive late to) a critique, even if your work is not complete._
+
+##### {QUIZES}
+
+Pop-quizzes on lectures and readings will be given in the first 10 minutes of class, every couple of weeks. If you are late for class, you forfeit your chance to take the quiz.
 
 ##### {RESEARCH}
 
@@ -98,23 +113,6 @@ You are responsible for planning ahead to be sure you have prepared any material
 In most cases you will sketch by hand to develop your ideas before moving to the computer to code. You will need to keep all working sketches, files for all projects and assignments.
 
 No late projects are accepted.
-
-##### {EXERCISES and HOMEWORK}
-
-Homework is due at the start of class and is to be submitted on paper.
-
-Exercises are not accepted late and are due at the beginning of class unless otherwise noted. High quality layouts are required with each exercise. Exercises are to be completed individually.
-
-##### {CRITIQUES AND PRESENTATIONS}
-
-Critiques require an organized presentation of process with visual samples (Keynote, Powerpoint, pdf, Prezi, etc). Critiques are meant to push you further in your thinking, exploration, and development of ideas. We will have critiques often so be prepared to talk about your work. You will be expected to express your ideas. You will gain experience organizing your thoughts and visual materials in a professional manner for presentation and discussion. As part of your project grade, you will be evaluated on the quality of your presentations.
-
-At each critique you will complete peer evaluations for 2-3 classmates. This guarantees feedback for each student in addition to my comments. The evaluations are included in your assignment grade. Even if you are not finished with your assignment, you are expected to attend the critique, celebrate the work of the other students and provide critical feedback. _Never miss (or arrive late to) a critique, even if your work is not complete._
-
-##### {QUIZES}
-
-Pop-quizzes on lectures and readings will be given in the first 10 minutes of class, every couple of weeks. If you are late for class, you forfeit your chance to take the quiz.
-
 
 ## Policies
 
