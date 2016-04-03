@@ -2,7 +2,7 @@ Official Links
 --------------
 
 - [Processing](https://processing.org/) + 
-[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/)
+[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/)
 
 
 Books
@@ -18,7 +18,7 @@ Videos
 - [Processing Live Hour of Code](https://youtu.be/27OPaNaeXMA)
 - [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
 - [How To Draw With Code | Casey Reas](https://youtu.be/_8DMEHxOLQE)
-- [2D Animation & Interaction (The Imaginary Institute)](https://imaginary-institute.com/scheduleenroll.php) / [Technical Reports](https://imaginary-institute.com/resources.php)
+- [2D Animation & Interaction (The Imaginary Institute)](https://imaginary-institute.com/scheduleenroll.php) + [Technical Reports](https://imaginary-institute.com/resources.php)
 - [Processing Tutorials](https://vimeo.com/album/2265325) [[alternative link](http://www.plethora-project.com/education/2011/09/12/processing-tutorials/)]
 
 
