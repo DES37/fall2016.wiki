@@ -1,8 +1,8 @@
-//------ DES 37 // COOL CODE_R ------//
+//------ DES 37 // Student Presentaions ------//
 
-Student presentations will range from historic innovations and influential figures to contemporary code-based projects by leading artists and designers.
+You will deliver a __2-3 minute visual presentation__ (5 images max) to the class evaluating and demonstrating (if possible) a topic ranging from historic innovations and influential figures to contemporary code-based projects by leading artists and designers.
 
-You will deliver a 2-3 minute visual presentation (5 images max) to the class evaluating and demonstrating (if possible) a topic.
+
 
 Consider aspects of your topic that are relevant and interesting to our class. _Include a critical analysis or response to the content of your research._
 
@@ -11,7 +11,7 @@ Remember to communicate to your audience! Dull (and over time limit) presentatio
 1. [7 tips to create visual presentations ](https://speakerdeck.com/emiland/7-tips-to-create-visual-presentations)
 2. [Presentation Advice](#Presentation-Advice)
 
-Submit an accompanying 1-page paper summarizing the information in your
+Submit an accompanying __1-page paper__ summarizing the information in your
 presentation. Cite at least two sources (for example, the designer’s
 site and a critical review).
 
@@ -22,9 +22,9 @@ ahead of time. Do not go over time!__
 
 ##### Print your paper
 
-_LastName, firstNameDES 37_ in the upper right corner  
-Double-spaced  
-Bibliography
+- _LastName, first Name DES 37_ in the upper right corner  
+- Double-spaced  
+- Include a bibliography
 
 ---
 
