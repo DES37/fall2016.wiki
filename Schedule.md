@@ -12,74 +12,85 @@ Introductions, Syllabus, Student Survey
 
 ###### Prepare
 
-- Watch: [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
-- Read: Processing Handbook Ch 1-3
-- Preview: [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
+- Watch / [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
+- Read / Processing Handbook Ch 1-3
+- Preview / [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
 
 ###### Submit
 
-- Due: [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
-- Due+Share: [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1N0wev1PCUOE4lZm5L1I3O85Qpz8D1SSKMJaiZ5R5LWU/edit?usp=sharing)
+- Due / [Student Survey](https://docs.google.com/a/ucdavis.edu/document/d/1gC-rciAy0trYjIUxy444LTOzAMyCHpzdcvMWu3NyB84/edit?usp=sharing)
+- Due+Share / [Response Paper](https://docs.google.com/a/ucdavis.edu/document/d/1N0wev1PCUOE4lZm5L1I3O85Qpz8D1SSKMJaiZ5R5LWU/edit?usp=sharing)
 
 ###### Assigned
 
-- [EX 1: Draw It!](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
+- [EX 1 (Draw It)](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
 
 ## Week 2
-
-Topic: Variables, Conditionals
 
 ##### April 5
 
 ###### Submit
 
-Due: paper sketch for EX 1
+- Due / Paper sketch for EX 1
+- Studio / EX 1
 
 ##### April 7
 
+###### Topic
+
+Variables and Conditionals
+
 ###### Submit
 
-Due+Critique: EX 1
+- Due+Critique / EX 1 (Draw It)
 
 ## Week 3
 
-Topic: Loops
+###### Topic
+
+Loops
 
 ## Week 4
 
-Topic: Random, Transform
-Generative Design
-Push/Pop
+###### Topic
+
+Random, Transform, Generative Design, Push/Pop
 
 ## Week 5
 
-Topic: Interactivity, Functions
+###### Topic
+
+Interactivity, Functions
 
 ## Week 6
 
-Topic: Arrays
+###### Topic
+
+Arrays
 
 ## Week 7
 
-Topic: Objects
+###### Topic
+
+Objects
 
 ## Week 8
 
-Topic: More Arrays and Objects, Typography
+###### Topic
+
+More Arrays and Objects, Typography
 
 ## Week 9
 
-Topic: Images, AV
+###### Topic
+
+Images, AV
 
 ## Week 10
 
-###### May 31
-
-###### May 2
-
 ## Final Exam
 
-###### June 8
+##### June 8
 
 10:30 AM
 
