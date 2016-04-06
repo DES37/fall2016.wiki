@@ -1,8 +1,4 @@
-//------ DES 37 // Student Presentaions ------//
-
-You will deliver a __2-3 minute visual presentation__ (5 images max) to the class evaluating and demonstrating (if possible) a topic ranging from historic innovations and influential figures to contemporary code-based projects by leading artists and designers.
-
-
+You will deliver a __2-3 minute visual presentation__ (5 images max) to the class evaluating and demonstrating (if possible) a [topic](Presentation Topics) ranging from historic innovations and influential figures to contemporary code-based projects by leading artists and designers.
 
 Consider aspects of your topic that are relevant and interesting to our class. _Include a critical analysis or response to the content of your research._
 
@@ -22,7 +18,7 @@ ahead of time. Do not go over time!__
 
 ##### Print your paper
 
-- _LastName, first Name DES 37_ in the upper right corner  
+- _LastName, first Name / DES 37_ in the upper right corner  
 - Double-spaced  
 - Include a bibliography
 
