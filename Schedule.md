@@ -42,35 +42,61 @@ Variables and Conditionals
 
 ###### Submit
 
-- Due+Critique / EX 1 (Draw It)
+- Due+Present / EX 1 (Draw It)
 
 ## Week 3
 
+##### April 12
+
 ###### Topic
 
-Loops
+Variables and Conditionals (continued)
+
+###### Assigned
+
+[EX 2](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
+
+##### April 14
+
+###### Prepare
+
+Read / Processing Handbook Ch
+
+###### Submit
+
+Due / Paper sketches for EX 2
+Studio / EX 2
 
 ## Week 4
 
 ###### Topic
 
-Random, Transform, Generative Design, Push/Pop
+Loops
+
+##### April 19
+
+###### Submit
+
+Due+Present / EX 2
+
 
 ## Week 5
 
 ###### Topic
 
-Interactivity, Functions
+Random, Transform, Generative Design, Push/Pop
 
 ## Week 6
 
 ###### Topic
 
-Arrays
+Interactivity, Functions
 
 ## Week 7
 
 ###### Topic
+
+Arrays
 
 Objects
 
