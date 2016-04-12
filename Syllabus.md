@@ -1,5 +1,6 @@
 # Coding for Designers
 
+
 DES 37 // Spring 2016 // UC Davis
 
 
@@ -15,6 +16,8 @@ Student Community Center 2103
 ###### Instructor
 
 **Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
+
+Office Hours: Wednesday 4-5 in 250 Cruess + by appointment
 
 ###### TA
 
