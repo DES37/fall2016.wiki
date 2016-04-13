@@ -1,20 +1,20 @@
 ## Week 1
 
-##### March 29
+##### Tuesday, March 29
 
 Introductions, Syllabus, Student Survey
 
-##### March 31
+##### Thursday, March 31
 
 ###### Topic
 
-[Introduction to Processing](https://drive.google.com/a/ucdavis.edu/file/d/0B9aw2LnXRNedZ3ZHSTVlNkNqcWM/view?usp=sharing)
+[Introduction to Processing](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Prepare
 
-- Watch / [Videos](http://learningprocessing.com/videos/) for CHAP 0, CHAP 1, and CHAP 2
-- Read / Processing Handbook Ch 1-3
-- Preview / [Examples](http://learningprocessing.com/examples/) for CHAP 1 and CHAP 2
+- Read / Processing Handbook: Chapter 1, 2, and 3
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 0, 1, and 2
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 1 2
 
 ###### Submit
 
@@ -23,49 +23,47 @@ Introductions, Syllabus, Student Survey
 
 ###### Assigned
 
-- [EX 1 (Draw It)](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
+- [Exercise 1 (Draw It)](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
 
 ## Week 2
 
-##### April 5
+##### Tuesday, April 5
 
 ###### Submit
 
-- Due / Paper sketch for EX 1
-- Studio / EX 1
+- Due / Paper sketch for Exercise 1
+- Studio / Exercise 1
 
-##### April 7
-
-###### Topic
-
-Variables and Conditionals
+##### Thursday, April 7
 
 ###### Submit
 
-- Due+Present / EX 1 (Draw It)
+- Due+Present / Exercise 1
 
 ## Week 3
 
-##### April 12
+##### Tuesday, April 12
 
 ###### Topic
 
-Variables and Conditionals (continued)
+[Variables and Conditionals](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Assigned
 
-[EX 2](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
+- [Exercise 2](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
 
-##### April 14
+##### Thursday, April 14
 
 ###### Prepare
 
-Read / Processing Handbook Ch
+- Read / Processing Handbook: Chapters 4-7
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 3, 4, and 5
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 3, 4, and 5
 
 ###### Submit
 
-Due / Paper sketches for EX 2
-Studio / EX 2
+- Due / Paper sketches for Exercise 2
+- Studio / Exercise 2
 
 ## Week 4
 
@@ -77,7 +75,7 @@ Loops
 
 ###### Submit
 
-Due+Present / EX 2
+Due+Present / Exercise 2
 
 
 ## Week 5
