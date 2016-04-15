@@ -50,7 +50,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Assigned
 
-- [Exercise 2](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
+- [Exercise 2 (Free Patterns)](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
 
 ##### Thursday, April 14
 
