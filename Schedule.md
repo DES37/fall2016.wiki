@@ -25,6 +25,8 @@ Introductions, Syllabus, Student Survey
 
 - [Exercise 1 (Draw It)](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
 
+---
+
 ## Week 2
 
 ##### Tuesday, April 5
@@ -38,7 +40,9 @@ Introductions, Syllabus, Student Survey
 
 ###### Submit
 
-- Due+Present / Exercise 1
+- Due+Share / Exercise 1
+
+---
 
 ## Week 3
 
@@ -46,7 +50,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Topic
 
-[Variables and Conditionals](https://piazza.com/ucdavis/spring2016/des37/resources)
+[**Variables and Conditionals**](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Assigned
 
@@ -65,24 +69,62 @@ Introductions, Syllabus, Student Survey
 - Due / Paper sketches for Exercise 2
 - Studio / Exercise 2
 
+---
+
 ## Week 4
 
-###### Topic
-
-Loops
-
-##### April 19
+##### Tuesday, April 19
 
 ###### Submit
 
-Due+Present / Exercise 2
-
-
-## Week 5
+- Due+Share / Exercise 2
 
 ###### Topic
 
-Random, Transform, Generative Design, Push/Pop
+[**Loops**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
+
+###### Assigned
+
+- [Exercise 3 (eQuilt)](https://)
+
+##### Thursday, April 21
+
+###### Prepare
+
+- Read / Processing Handbook: Chapters 8 (*Repeat*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 6
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 6 (open them)
+
+###### Submit
+
+- Due / Paper sketches for Exercise 3
+- Studio / Exercise 3
+
+###### Student Presentations
+
+1. Soyeon Kim / John Maeda (MIT Media Lab)
+2. Katrina Torres / William Gibson (Cyberspace, Cyberpunk)
+3. Keith Moua / Charles Csuri (Hummingbird, 1967)
+4. Linda Tran / Nam June Paik (Random Access, 1963)
+5. 
+---
+
+## Week 5
+
+##### Tuesday, April 26
+
+###### Submit
+
+- Due+Share / Exercise 3
+
+###### Topic
+
+[**Random, Transform, Generative Design, Push/Pop**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
+
+###### Assigned
+
+- Exercise 4
+
 
 ## Week 6
 
