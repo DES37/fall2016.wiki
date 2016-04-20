@@ -17,11 +17,13 @@ Student Community Center 2103
 
 **Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
 
-Office Hours: Wednesday 4-5 in 250 Cruess + by appointment
+Office Hours: Thursdays noon-1pm in 250 Cruess + by appointment
 
 ###### TA
 
 **Charlie Yuanzheng Liu** ([yzhliu@ucdavis.edu](mailto:yzhliu@ucdavis.edu))
+
+Office Hours: Monday 4:30-6pm in 2306 Academic Surge
 
 ###### Questions
 
