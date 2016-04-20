@@ -125,7 +125,7 @@ Attendance will be taken at the beginning and end of class. you must participate
 
 Tardiness results in 50% off your daily attendance grade. If you arrive late, it is your responsibility to make sure that you are marked present.
 
-If an absence is unavoidable, it is your responsibility to obtain notes, handouts and assignments from another student and learn the material you missed. If you have unanswered questions, contact our TA. If you have talked with other students and still have a question that I can help you with, you may email me. Please be very specific about what you do know and what is will unclear. I will do my best to answer emails within 48 hours; however, I don’t unusally read email on the weekend. If you are aware of an upcoming absence, please make arrangements with me ahead of time.
+If an absence is unavoidable, it is your responsibility to obtain notes, handouts and assignments from another student and learn the material you missed. If you have unanswered questions, contact our TA. If you have talked with other students and still have a question that I can help you with, you may email me. Please be very specific about what you do know and what is unclear. I will do my best to answer emails within 48 hours; however, I don’t usually read email on the weekend. If you are aware of an upcoming absence, please make arrangements with me ahead of time.
 
 
 #### Cell Phone Policy

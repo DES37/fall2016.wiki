@@ -91,7 +91,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapters 8 (*Repeat*)
+- Read / Processing Handbook: Chapter 8 (*Repeat*)
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 6
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 6 (open them)
 
