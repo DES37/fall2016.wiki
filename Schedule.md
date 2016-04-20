@@ -85,7 +85,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Assigned
 
-- [Exercise 3 (eQuilt)](https://)
+- [Exercise 3 (eQuilt)](https://docs.google.com/document/d/12Rl5mxIX-X28prYT3zyLwYI0IEXA5BzcB1OahCWfJTQ/edit?usp=sharing)
 
 ##### Thursday, April 21
 
