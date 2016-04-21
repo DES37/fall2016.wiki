@@ -2,7 +2,7 @@
 
 ##### Tuesday, March 29
 
-Introductions, Syllabus, Student Survey
+**Introductions, Syllabus, Student Survey**
 
 ##### Thursday, March 31
 
@@ -23,7 +23,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Assigned
 
-- [Exercise 1 (Draw It)](https://docs.google.com/a/ucdavis.edu/document/d/1_ir6XNpEKrNwcddWtZEITs3DrIN-6b4HYDhPWN4-O2U/edit?usp=sharing)
+- [Exercise 1 / Draw It]((Assignments#exercises))
 
 ---
 
@@ -54,7 +54,7 @@ Introductions, Syllabus, Student Survey
 
 ###### Assigned
 
-- [Exercise 2 (Free Patterns)](https://docs.google.com/a/ucdavis.edu/document/d/19AcxGb5btBlEH0VgXIBMGKCu5-Wdjaufk_wIGIqG7uc/edit?usp=sharing)
+- [Exercise 2 / Free Patterns](Assignments#exercises)
 
 ##### Thursday, April 14
 
@@ -81,11 +81,11 @@ Introductions, Syllabus, Student Survey
 
 ###### Topic
 
-[**Loops**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
+[**Loops**](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Assigned
 
-- [Exercise 3 (eQuilt)](https://docs.google.com/document/d/12Rl5mxIX-X28prYT3zyLwYI0IEXA5BzcB1OahCWfJTQ/edit?usp=sharing)
+- [Exercise 3 / eQuilt](Assignments#exercises)
 
 ##### Thursday, April 21
 
@@ -106,7 +106,7 @@ Introductions, Syllabus, Student Survey
 2. Katrina Torres / William Gibson (Cyberspace, Cyberpunk)
 3. Keith Moua / Charles Csuri (Hummingbird, 1967)
 4. Linda Tran / Nam June Paik (Random Access, 1963)
-5. 
+
 ---
 
 ## Week 5
