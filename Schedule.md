@@ -125,14 +125,37 @@
 
 - Exercise 4
 
+##### Thursday, April 28
+
+###### Student Presentations
+
+1. Vanessa Barajas / Jeffrey Shaw (The Legible City, 1989)
+2. Wu, Julia / Eno Henze (Red Ambush)
+3. Hang To  /Jennifer Steinkamp
+4. Miguel Gonzales/ Computer Graphics in Tron (Ken Perlin)
+
 
 ## Week 6
+
+##### Thursday, May 3
 
 ###### Topic
 
 Interactivity, Functions
 
+##### Thursday, May 5
+
+###### Student Presentations
+
+1. Rachel Ho / E.A.T. (Pepsi-Cola Pavilion - World Expo Osaka, 1970)
+2. Ashley Jackson / PIXAR
+3. Angela Won / The Endless Forest
+4. Victoria Chau / Jim Cambell
+
+
 ## Week 7
+
+##### Thursday, May 10
 
 ###### Topic
 
@@ -140,23 +163,58 @@ Arrays
 
 Objects
 
+##### Thursday, May 12
+
+###### Student Presentations
+
+1. Megan Marschall / Alan Turing
+2. Jonathan Lu / Marcel Duchamp (rules, Rotary Glass Plates)
+3. Alina Chetcuti / Motion Theory
+4. Min Kyung Seo / Cedric Kiefer (Growing Data)
+
+
 ## Week 8
+
+##### Thursday, May 17
 
 ###### Topic
 
 More Arrays and Objects, Typography
 
+##### Thursday, May 19
+
+###### Student Presentations
+
+1. Alejandra Sanchez / FIELD (10,000 Digital Paintings)
+2. Yitian Ma / Joshua Davis
+3.Nicholas Todd / 01sj.org
+4. Debparna Pratiher / Alan Kay
+
 ## Week 9
+
+##### Thursday, May 24
 
 ###### Topic
 
 Images, AV
 
+##### Thursday, May 26
+
+###### Student Presentations
+
+1. Madeleine Hernandez / TBD
+
+
+
 ## Week 10
 
-## Final Exam
+##### Thursday, May 31
 
-##### June 8
+##### Thursday, June 2
+
+## Final Critique
+
+##### Wednesday, June 8
 
 10:30 AM
 
