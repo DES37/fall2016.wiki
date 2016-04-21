@@ -5,7 +5,7 @@ Consider aspects of your topic that are relevant and interesting to our class. _
 Remember to communicate to your audience! Dull (and over time limit) presentations receive lower grades. The quality of the presentation must meet basic design guidelines for effective visual presentations:
 
 1. [7 tips to create visual presentations ](https://speakerdeck.com/emiland/7-tips-to-create-visual-presentations)
-2. [Presentation Advice](#Presentation-Advice)
+2. [Presentation Advice](#presentation-advice)
 
 Submit an accompanying __1-page paper__ summarizing the information in your
 presentation. Cite at least two sources (for example, the designer’s
