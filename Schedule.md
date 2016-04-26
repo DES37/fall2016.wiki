@@ -119,20 +119,26 @@
 
 ###### Topic
 
-[**Random, Transform, Generative Design, Push/Pop**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
+[**Random, Transform, Functions**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
 
 ###### Assigned
 
-- Exercise 4
+- Exercise 4 / Functions Create Form
 
 ##### Thursday, April 28
+
+###### Prepare
+
+- Read / Processing Handbook: Chapter 21 (*Random*), Ch 14 (*Transform*), Ch 24 (*Functions*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 7 (open them)
 
 ###### Student Presentations
 
 1. Vanessa Barajas / Jeffrey Shaw (The Legible City, 1989)
 2. Wu, Julia / Eno Henze (Red Ambush)
-3. Hang To  /Jennifer Steinkamp
-4. Miguel Gonzales/ Computer Graphics in Tron (Ken Perlin)
+3. Hang To / Jennifer Steinkamp
+4. Miguel Gonzales / Computer Graphics in Tron (Ken Perlin)
 
 
 ## Week 6
@@ -141,7 +147,7 @@
 
 ###### Topic
 
-Interactivity, Functions
+Interactivity, Arrays
 
 ##### Thursday, May 5
 
@@ -158,8 +164,6 @@ Interactivity, Functions
 ##### Thursday, May 10
 
 ###### Topic
-
-Arrays
 
 Objects
 
