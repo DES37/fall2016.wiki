@@ -34,7 +34,10 @@
 ###### Submit
 
 - Due / Paper sketch for Exercise 1
-- Studio / Exercise 1
+
+###### Studio
+
+Exercise 1
 
 ##### Thursday, April 7
 
@@ -67,7 +70,10 @@
 ###### Submit
 
 - Due / Paper sketches for Exercise 2
-- Studio / Exercise 2
+
+###### Studio
+
+Exercise 2
 
 ---
 
@@ -98,7 +104,10 @@
 ###### Submit
 
 - Due / Paper sketches for Exercise 3
-- Studio / Exercise 3
+
+##### Studio
+
+Exercise 3
 
 ###### Student Presentations
 
@@ -123,15 +132,20 @@
 
 ###### Assigned
 
-- Exercise 4 / Functions Create Form
+- [Exercise 4 / Functions Create Form]((Assignments#exercises))
 
 ##### Thursday, April 28
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 21 (*Random*), Ch 14 (*Transform*), Ch 24 (*Functions*)
+- Read / Processing Handbook: Chapter 21 (*Random*), Ch 14 (*Transform*), Ch 24 (*Functions*), Ch 7 (*Interactivity*)
+- Review / [2d Transformations Tutorial](https://processing.org/tutorials/transform2d/)
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 7 (open them)
+
+###### Submit
+
+- Due / Paper sketches for Exercise 4
 
 ###### Student Presentations
 
@@ -140,10 +154,18 @@
 3. Hang To / Jennifer Steinkamp
 4. Miguel Gonzales / Computer Graphics in Tron (Ken Perlin)
 
+###### Studio
+
+Exercise 4
+
 
 ## Week 6
 
 ##### Tuesday, May 3
+
+###### Submit
+
+- Due+Share / Exercise 4
 
 ###### Topic
 
