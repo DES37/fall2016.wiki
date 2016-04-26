@@ -143,7 +143,7 @@
 
 ## Week 6
 
-##### Thursday, May 3
+##### Tuesday, May 3
 
 ###### Topic
 
@@ -161,7 +161,7 @@ Interactivity, Arrays
 
 ## Week 7
 
-##### Thursday, May 10
+##### Tuesday, May 10
 
 ###### Topic
 
@@ -179,7 +179,7 @@ Objects
 
 ## Week 8
 
-##### Thursday, May 17
+##### Tuesday, May 17
 
 ###### Topic
 
@@ -196,7 +196,7 @@ More Arrays and Objects, Typography
 
 ## Week 9
 
-##### Thursday, May 24
+##### Tuesday, May 24
 
 ###### Topic
 
@@ -212,7 +212,7 @@ Images, AV
 
 ## Week 10
 
-##### Thursday, May 31
+##### Tuesday, May 31
 
 ##### Thursday, June 2
 
