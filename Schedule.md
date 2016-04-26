@@ -107,10 +107,9 @@ Exercise 2
 
 ###### Student Presentations
 
-1. Soyeon Kim / John Maeda (MIT Media Lab)
-2. Katrina Torres / William Gibson (Cyberspace, Cyberpunk)
-3. Keith Moua / Charles Csuri (Hummingbird, 1967)
-4. Linda Tran / Nam June Paik (Random Access, 1963)
+1. Katrina Torres / William Gibson (Cyberspace, Cyberpunk)
+2. Keith Moua / Charles Csuri (Hummingbird, 1967)
+3. Linda Tran / Nam June Paik (Random Access, 1963)
 
 ###### Studio
 
