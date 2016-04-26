@@ -105,16 +105,16 @@ Exercise 2
 
 - Due / Paper sketches for Exercise 3
 
-##### Studio
-
-Exercise 3
-
 ###### Student Presentations
 
 1. Soyeon Kim / John Maeda (MIT Media Lab)
 2. Katrina Torres / William Gibson (Cyberspace, Cyberpunk)
 3. Keith Moua / Charles Csuri (Hummingbird, 1967)
 4. Linda Tran / Nam June Paik (Random Access, 1963)
+
+###### Studio
+
+Exercise 3
 
 ---
 
@@ -136,10 +136,14 @@ Exercise 3
 
 ##### Thursday, April 28
 
+###### Topic
+
+**Functions** (continued)**, Interactivity**
+
 ###### Prepare
 
 - Read / Processing Handbook: Chapter 21 (*Random*), Ch 14 (*Transform*), Ch 24 (*Functions*), Ch 7 (*Interactivity*)
-- Review / [2d Transformations Tutorial](https://processing.org/tutorials/transform2d/)
+- Review / [2D Transformations Tutorial](https://processing.org/tutorials/transform2d/)
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 7 (open them)
 
@@ -158,6 +162,7 @@ Exercise 3
 
 Exercise 4
 
+---
 
 ## Week 6
 
@@ -169,7 +174,7 @@ Exercise 4
 
 ###### Topic
 
-Interactivity, Arrays
+Arrays
 
 ##### Thursday, May 5
 
