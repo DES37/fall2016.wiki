@@ -57,7 +57,7 @@ This course is a combination of lecture/discussion and studio/workshop. There ar
 #### Supplies
 
 * Removable storage (such as a USB flash drive or external hard drive). Always have a backup of your files. 
-* Two-pocket folder for submitting physical materials (with your **last name, first name, DES 37** labeled on the upper right corner in a visually readable graphic style-- think contrast and readability!)
+* Two-pocket folder for submitting physical materials (with your **last name, first name, DES 37** labeled on the upper right corner in a visually readable graphic style -- think contrast and readability!)
 * Graph Paper Sketchbook, 8.5 x 11, perforated pages (bring to every class).
 
 ## Grades

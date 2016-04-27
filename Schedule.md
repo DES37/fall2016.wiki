@@ -14,7 +14,7 @@
 
 - Read / Processing Handbook: Chapter 1, 2, and 3
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 0, 1, and 2
-- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 1 2
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 1 and 2
 
 ###### Submit
 
@@ -141,9 +141,9 @@ Exercise 3
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 21 (*Random*), Ch 14 (*Transform*), Ch 24 (*Functions*), Ch 7 (*Interactivity*)
+- Read / Processing Handbook: Chapter 21 (*Random*), Ch. 14 (*Transform*), Ch. 24 (*Functions*), Ch. 7 (*Interactivity*)
 - Review / [2D Transformations Tutorial](https://processing.org/tutorials/transform2d/)
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 3 (*Interaction*) and Chapter 7 (*Functions*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 7 (open them)
 
 ###### Submit
