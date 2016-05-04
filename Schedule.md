@@ -140,7 +140,7 @@ Exercise 3
 
 ###### Topic
 
-[**Random, Transform, Functions**](https://piazza.com/ucdavis/spring2016/des37/resources) (pdf forthcoming)
+[**Random, Transform, Functions**](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Assigned
 
@@ -190,6 +190,20 @@ Arrays
 
 ##### Thursday, May 5
 
+###### Prepare
+
+- Read / Processing Handbook: Chapter 28 (*Arrays)* and 25 (*Objects*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 9 (*Arrays*) and Chapter 8 (*Objects*)
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 9 and 8 (open them)
+
+###### Topic
+
+Objects
+
+###### Assigned
+
+- [Exercise 5 / Functions Create Form]((Assignments#exercises))
+
 ###### Student Presentations
 
 1. Rachel Ho / E.A.T. (Pepsi-Cola Pavilion - World Expo Osaka, 1970)
@@ -197,14 +211,15 @@ Arrays
 3. Angela Won / The Endless Forest
 4. Victoria Chau / Jim Cambell
 
+---
 
 ## Week 7
 
 ##### Tuesday, May 10
 
-###### Topic
+###### Submit
 
-Objects
+- Due / Paper sketches for Exercise 5
 
 ##### Thursday, May 12
 
