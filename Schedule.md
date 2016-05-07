@@ -192,7 +192,7 @@ Arrays
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 28 (*Arrays)* and 25 (*Objects*)
+- Read / Processing Handbook: Chapter 28 (*Arrays*) and 25 (*Objects*)
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 9 (*Arrays*) and Chapter 8 (*Objects*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 9 and 8 (open them)
 
@@ -217,11 +217,28 @@ Objects
 
 ##### Tuesday, May 10
 
+###### Prepare
+
+- Read / Processing Handbook: Chapter 11 *(Text)* and 12 *(Typography)*
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 17 *(Text)*
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 17
+
+
 ###### Submit
 
 - Due / Paper sketches for Exercise 5
 
 ##### Thursday, May 12
+
+###### Prepare
+
+- Read / Processing Handbook: Chapter 13 *(Image)*
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 15 *(Images and Pixles)*
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 15
+
+###### Submit
+
+- Due+Share / Exercise 5
 
 ###### Student Presentations
 
