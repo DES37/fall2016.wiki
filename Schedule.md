@@ -198,7 +198,7 @@ Arrays
 
 ###### Topic
 
-Objects
+Objects, Text
 
 ###### Assigned
 
@@ -223,22 +223,25 @@ Objects
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 17 *(Text)*
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 17
 
-
 ###### Submit
 
 - Due / Paper sketches for Exercise 5
 
 ##### Thursday, May 12
 
-###### Prepare
-
-- Read / Processing Handbook: Chapter 13 *(Image)*
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 15 *(Images and Pixles)*
-- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 15
-
 ###### Submit
 
 - Due+Share / Exercise 5
+
+###### Prepare
+
+- Read / Processing Handbook: Chapter 13 *(Image)*
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 15 *(Images and Pixels)*
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 15
+
+###### Topic
+
+Images
 
 ###### Student Presentations
 
@@ -247,6 +250,7 @@ Objects
 3. Alina Chetcuti / Motion Theory
 4. Min Kyung Seo / Cedric Kiefer (Growing Data)
 
+--
 
 ## Week 8
 
@@ -254,7 +258,7 @@ Objects
 
 ###### Topic
 
-More Arrays and Objects, Typography
+More Arrays and Objects
 
 ##### Thursday, May 19
 
@@ -265,13 +269,14 @@ More Arrays and Objects, Typography
 3.Nicholas Todd / 01sj.org
 4. Debparna Pratiher / Alan Kay
 
+
 ## Week 9
 
 ##### Tuesday, May 24
 
 ###### Topic
 
-Images, AV
+Audio/Video
 
 ##### Thursday, May 26
 
@@ -280,12 +285,12 @@ Images, AV
 1. Madeleine Hernandez / TBD
 
 
-
 ## Week 10
 
 ##### Tuesday, May 31
 
 ##### Thursday, June 2
+
 
 ## Final Critique
 
