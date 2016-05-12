@@ -246,6 +246,10 @@ Exercise 4
 
 Images
 
+###### Assigned
+
+- [Final Project Part 1: Generative Design](https://docs.google.com/document/d/1HSP_Vl20oUj4X2NXyf4FvqYHw2qC0rr4H01j7JMy7uA/edit?usp=sharing)
+
 ###### Student Presentations
 
 1. Megan Marschall / Alan Turing
@@ -259,11 +263,24 @@ Images
 
 ##### Tuesday, May 17
 
-###### Topic
+###### Submit
 
-More Arrays and Objects
+- Due / Generative Design: Brainstorm, Moodboard, Visual Research Summary
+- Due (end of class) / Generative Design: White paper and Graph paper explorations
+
+###### Studio
+
+- Generative Design
 
 ##### Thursday, May 19
+
+###### Submit
+
+- Due / Generative Design: Processing Sketch Iteration One
+
+###### Studio
+
+- Generative Design
 
 ###### Student Presentations
 
@@ -277,11 +294,19 @@ More Arrays and Objects
 
 ##### Tuesday, May 24
 
+###### Submit
+
+- Due / Generative Design: Processing Sketch Iteration Two
+
 ###### Topic
 
 Audio/Video
 
 ##### Thursday, May 26
+
+###### Submit
+
+- Due+Critique / Generative Design Code and Presentations
 
 ###### Student Presentations
 
