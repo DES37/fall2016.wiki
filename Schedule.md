@@ -165,10 +165,9 @@ Exercise 3
 
 ###### Student Presentations
 
-1. Vanessa Barajas / Jeffrey Shaw (The Legible City, 1989)
-2. Wu, Julia / Eno Henze (Red Ambush)
-3. Hang To / Jennifer Steinkamp
-4. Miguel Gonzales / Computer Graphics in Tron (Ken Perlin)
+1. Wu, Julia / Eno Henze (Red Ambush)
+2. Hang To / Jennifer Steinkamp
+3. Miguel Gonzales / Computer Graphics in Tron (Ken Perlin)
 
 ###### Studio
 
@@ -186,7 +185,7 @@ Exercise 4
 
 ###### Topic
 
-Arrays
+[**Arrays**](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ##### Thursday, May 5
 
@@ -198,7 +197,7 @@ Arrays
 
 ###### Topic
 
-Objects, Text
+[**Objects, Text**](https://piazza.com/ucdavis/spring2016/des37/resources)
 
 ###### Assigned
 
@@ -266,7 +265,7 @@ More Arrays and Objects
 
 1. Alejandra Sanchez / FIELD (10,000 Digital Paintings)
 2. Yitian Ma / Joshua Davis
-3.Nicholas Todd / 01sj.org
+3. Nicholas Todd / 01sj.org
 4. Debparna Pratiher / Alan Kay
 
 
@@ -283,14 +282,13 @@ Audio/Video
 ###### Student Presentations
 
 1. Madeleine Hernandez / TBD
-
+2. Erik Laats / TBD
 
 ## Week 10
 
 ##### Tuesday, May 31
 
 ##### Thursday, June 2
-
 
 ## Final Critique
 
