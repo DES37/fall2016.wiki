@@ -163,15 +163,15 @@ Exercise 3
 
 - Due / Paper sketches for Exercise 4
 
+###### Studio
+
+Exercise 4
+
 ###### Student Presentations
 
 1. Wu, Julia / Eno Henze (Red Ambush)
 2. Hang To / Jennifer Steinkamp
 3. Miguel Gonzales / Computer Graphics in Tron (Ken Perlin)
-
-###### Studio
-
-Exercise 4
 
 ---
 
@@ -225,6 +225,10 @@ Exercise 4
 ###### Submit
 
 - Due / Paper sketches for Exercise 5
+
+###### Studio
+
+- Exercise 5
 
 ##### Thursday, May 12
 
@@ -295,5 +299,4 @@ Audio/Video
 ##### Wednesday, June 8
 
 10:30 AM
-
 
