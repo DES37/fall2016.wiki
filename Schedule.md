@@ -201,7 +201,7 @@ Exercise 4
 
 ###### Assigned
 
-- [Exercise 5 / Functions Create Form]((Assignments#exercises))
+- [Exercise 5 / Functions Create Form](Assignments#exercises)
 
 ###### Student Presentations
 
@@ -218,8 +218,8 @@ Exercise 4
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 11 *(Text)* and 12 *(Typography)*
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 17 *(Text)*
+- Read / Processing Handbook: Chapter 11 (*Text*) and 12 (*Typography*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 17 (*Text*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 17
 
 ###### Submit
@@ -238,8 +238,8 @@ Exercise 4
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 13 *(Image)*
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 15 *(Images and Pixels)*
+- Read / Processing Handbook: Chapter 13 (*Image*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 15 (*Images and Pixels*)
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 15
 
 ###### Topic
