@@ -289,6 +289,7 @@ Images
 3. Nicholas Todd / 01sj.org
 4. Debparna Pratiher / Alan Kay
 
+---
 
 ## Week 9
 
@@ -298,30 +299,48 @@ Images
 
 - Due / Generative Design: Processing Sketch Iteration Two
 
-###### Topic
-
-Audio/Video
-
 ##### Thursday, May 26
 
 ###### Submit
 
 - Due+Critique / Generative Design Code and Presentations
 
-###### Student Presentations
+##### Assigned
 
-1. Madeleine Hernandez / TBD
-2. Erik Laats / TBD
+- [Final Project Part 2: Interactive Design](https://docs.google.com/document/d/1023yNbceG3sN9qBhdA1ile4YYR7u2WZ7tbxZSmMRqNc/edit?usp=sharing)
+
+---
 
 ## Week 10
 
 ##### Tuesday, May 31
 
+###### Submit
+
+- Due / Interactive Design: Research summary, white paper and graph paper explorations
+
+###### Student Presentations
+
+1. Madeleine Hernandez / TBD
+2. Erik Laats / TBD
+
+###### Studio
+
+- Interactive Design
+
 ##### Thursday, June 2
+
+##### Submit
+
+- Due / Interactive Design: Processing Sketch Iteration One
+
+###### Studio
+
+- Interactive Design
 
 ## Final Critique
 
-##### Wednesday, June 8
+##### Wednesday, June 8, 10:30 AM
 
-10:30 AM
+Due+Critique / Interactive Design: Final Code and Presentations
 
