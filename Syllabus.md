@@ -83,7 +83,7 @@ You will receive feedback on your progress in the form of grades, verbal critiqu
 
 #### Protocol
 
-- All papers must have your __last name, first name, DES 37__ in the _top right corner_. Multipage documents must be stapled. 
+- All papers must have your __last name, first name, DES 37, assignment__ in the _top right corner_. Multipage documents must be stapled. 
 - See exercise/assignment descriptions as to guidelines for naming digital folders and files. Save backups of all digital files.
 
 
