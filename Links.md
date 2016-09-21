@@ -8,7 +8,6 @@ Official Links
 Books
 -----
 
-- [Learning Processing](http://learningprocessing.com/) by [Dan Shiffman](http://shiffman.net/) + [Videos](http://learningprocessing.com/videos/) / [Examples](http://learningprocessing.com/examples/)
 - [The Nature of Code](http://natureofcode.com/book/book/) + [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) 
 
 

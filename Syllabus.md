@@ -1,15 +1,16 @@
 # Coding for Designers
 
 
-DES 37 // Spring 2016 // UC Davis
+DES 37 // Fall 2016 // UC Davis // Section 002
 
 
 ## General Information
 
 #### Time/Place
 
-Tuesday/Thursday 9:00-11:50  
+Monday/Wednesday 4:40-7:30pm
 Student Community Center 2103
+
 
 #### Contacts
 
@@ -17,17 +18,17 @@ Student Community Center 2103
 
 **Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
 
-Office Hours: Thursdays noon-1pm in 250 Cruess + by appointment
+Office Hours: TBD
 
 ###### TA
 
-**Charlie Yuanzheng Liu** ([yzhliu@ucdavis.edu](mailto:yzhliu@ucdavis.edu))
+**Juran Zhang** ([yzhliu@ucdavis.edu](mailto:jurzhang@ucdavis.edu))
 
-Office Hours: Monday 4:30-6pm in 2306 Academic Surge
+Office Hours: TBD
 
 ###### Questions
 
-Please use [Piazza](https://piazza.com/ucdavis/spring2016/des37/home) for general questions about course material. Students are also encouraged to use it a discussion forum.
+Please use Canvas for general questions about course material. Students are also encouraged to use it a discussion forum.
 
 #### Course description
 
@@ -41,7 +42,6 @@ Technical demonstrations include Processing.
 
 Required: DES 1, 14, 15, 16
 
-
 #### Course Format
 
 This course is a combination of lecture/discussion and studio/workshop. There are lectures on various topics to help you build your skills from week to week, and you will work in class on projects. We spend much of class working and reviewing work, so your participation is important and will reflect in your grade. In addition, you are welcome to meet with me on an individual basis to discuss your work.
@@ -52,23 +52,30 @@ This course is a combination of lecture/discussion and studio/workshop. There ar
 #### Required Text
 
 - [Processing: A Programming Handbook for Visual Designers and Artists
-(Second Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry / available to campus users [electronically](http://ieeexplore.ieee.org/servlet/opac?bknumber=7008153)
+(2nd Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry / available to campus users [electronically](http://ieeexplore.ieee.org/servlet/opac?bknumber=7008153)
+
+#### Recommended Texts
+
+- [Learning Processing](http://learningprocessing.com/) (2nd Edition) by [Dan Shiffman](http://shiffman.net/) / available to campus users  electronically (see also his [Examples](http://learningprocessing.com/examples/) and [Videos](http://learningprocessing.com/videos/)]
+
+- [Make: Getting Started with Processing](http://www.makershed.com/products/getting-started-with-processing-2nd-edition) by Casey Reas and Ben Fry
+
 
 #### Supplies
 
 * Removable storage (such as a USB flash drive or external hard drive). Always have a backup of your files. 
 * Two-pocket folder for submitting physical materials (with your **last name, first name, DES 37** labeled on the upper right corner in a visually readable graphic style -- think contrast and readability!)
-* Graph Paper Sketchbook, 8.5 x 11, perforated pages (bring to every class).
+* Graph paper and plain white paper, 8.5 x 11 (bring to every class).
 
 ## Grades
 
 You will receive feedback on your progress in the form of grades, verbal critiques and discussions. Your final grade will be determined by the following:
 
 - Attendance/Participation (10%)
-- Homework (5%)
+- Homework (10%)
 - Quizes (10%)
-- Exercises (25%)
-- Project (50%)
+- Studios (25%)
+- Project (40%)
 - Student Presentations (5%)
 
 #### Evaluation
@@ -89,11 +96,13 @@ You will receive feedback on your progress in the form of grades, verbal critiqu
 
 #### Assignments
 
-##### {EXERCISES and HOMEWORK}
+##### {HOMEWORK}
 
 Homework is due at the start of class and is to be submitted on paper.
 
-Code exercises are not accepted late and are due at the beginning of class unless otherwise noted. High quality layouts are required with each exercise. Exercises are to be completed individually.
+##### {STUDIOS}
+
+Studio exercises are not accepted late and are due at the beginning of class unless otherwise noted. High quality layouts are required with each exercise. Studio exercises are to be completed individually.
 
 ##### {CRITIQUES AND PRESENTATIONS}
 
@@ -103,13 +112,7 @@ At each critique you will complete peer evaluations for 2-3 classmates. This gua
 
 ##### {QUIZES}
 
-Pop-quizzes on lectures and readings will be given in the first 10 minutes of class, every couple of weeks. If you are late for class, you forfeit your chance to take the quiz.
-
-##### {RESEARCH}
-
-Some of your work will require library and online research, such as finding out about a particular designer. Become familiar with the resources in the Shields library (as well as other libraries and resources) so that you know where to look for good examples of code and design.
-
-Process materials are due (in their final form) at the beginning of class unless otherwise noted. Assignments will be accepted up to one week late for 85% credit. Nothing can be turned in past one week late without overriding circumstances.
+Quizzes on lectures and readings will be given several times a quarter, at the beginning of class. If you are late for class, you forfeit your chance to take the quiz.
 
 ##### {PROJECTS}
 
@@ -118,6 +121,12 @@ You are responsible for planning ahead to be sure you have prepared any material
 In most cases you will sketch by hand to develop your ideas before moving to the computer to code. You will need to keep all working sketches, files for all projects and assignments.
 
 No late projects are accepted.
+
+##### {RESEARCH}
+
+Some of your work will require library and online research, such as finding out about a particular designer. Become familiar with the resources in the Shields library (as well as other libraries and resources) so that you know where to look for good examples of code and design.
+
+Process materials are due (in their final form) at the beginning of class unless otherwise noted. Assignments will be accepted up to one week late for 85% credit. Nothing can be turned in past one week late without overriding circumstances.
 
 ## Policies
 
@@ -134,7 +143,7 @@ If an absence is unavoidable, it is your responsibility to obtain notes, handout
 
 ###### Be Present
 
-During class time, your cell phone, or its equivalent, is to be turned off and out of sight. Exceptions may be made only if you discuss your situation prior to the start of that day’s class; in this case, your cell phone must be set to vibrate/silent.
+During class time, your cell phone, or its equivalent, is to be turned off and out of sight. Exceptions may be made only if you discuss your situation prior to the start of that day’s class; in this case, your cell phone must be set to vibrate/silent. Students are also asked to refrain from using headphones during class time.
 
 Plan on being present in class and developing efficient work habits. Studies show that multi-tasking is less effective than many of us believe! Surfing the Internet, checking email, instant messaging, etc. take away from your ability to participate fully in class. Participation counts for 10% of your grade–this can sometimes be the difference between one letter grade and the next.
 
