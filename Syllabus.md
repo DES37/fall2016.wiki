@@ -8,7 +8,7 @@ DES 37 // Fall 2016 // UC Davis // Section 002
 
 #### Time/Place
 
-Monday/Wednesday 4:40-7:30pm
+Monday/Wednesday 4:40-7:30pm  
 Student Community Center 2103
 
 
