@@ -21,7 +21,7 @@
 
 **Introduction to Processing**
 
-##### Tuesday, April 19
+##### Monday, September 26
 
 ###### Submit
 
@@ -97,7 +97,6 @@
 --
 
 ## Week 11
-
 
 **Interactive Design**
 
