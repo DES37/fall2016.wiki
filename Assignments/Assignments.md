@@ -1,11 +1,11 @@
 Exercises
 ---------
 
-- EX 1 / Draw It]
-- EX 2 / Free Patterns]
-- EX 3 / eQuilt]
-- EX 4 / Functions Create Form]
-- EX 5 / Interactive Fortunes]
+- EX 1 / Draw It
+- EX 2 / Free Patterns
+- EX 3 / eQuilt
+- EX 4 / Functions Create Form
+- EX 5 / Interactive Fortunes
 
 Class Project
 -------------
