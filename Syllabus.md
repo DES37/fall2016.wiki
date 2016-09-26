@@ -22,7 +22,7 @@ Office Hours: TBD
 
 ###### TA
 
-**Juran Zhang** ([yzhliu@ucdavis.edu](mailto:jurzhang@ucdavis.edu))
+**Juran Zhang** ([jurzhang@ucdavis.edu](mailto:jurzhang@ucdavis.edu))
 
 Office Hours: TBD
 
