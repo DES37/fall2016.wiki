@@ -56,7 +56,7 @@ This course is a combination of lecture/discussion and studio/workshop. There ar
 
 #### Recommended Texts
 
-- [Learning Processing](http://learningprocessing.com/) (2nd Edition) by [Dan Shiffman](http://shiffman.net/) / available to campus users  electronically (see also his [Examples](http://learningprocessing.com/examples/) and [Videos](http://learningprocessing.com/videos/)]
+- [Learning Processing](http://learningprocessing.com/) (2nd Edition) by [Dan Shiffman](http://shiffman.net/) / available to campus users  electronically (see also his [Examples](http://learningprocessing.com/examples/) and [Videos](http://learningprocessing.com/videos/))
 
 - [Make: Getting Started with Processing](http://www.makershed.com/products/getting-started-with-processing-2nd-edition) by Casey Reas and Ben Fry
 
