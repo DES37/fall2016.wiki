@@ -1,11 +1,13 @@
+Note: please see the class [schedule](Schedule) for a due dates and additional assignments.
+
 Exercises
 ---------
 
-- EX 1 / Draw It
-- EX 2 / Free Patterns
-- EX 3 / eQuilt
-- EX 4 / Functions Create Form
-- EX 5 / Interactive Fortunes
+- [Studio 1: Draw It](https://canvas.ucdavis.edu/courses/42328/assignments)
+- Studio 2: Free Patterns
+- Studio 3: eQuilt
+- Studio 4: Functions Create Form
+- Studio 5: Interactive Fortunes
 
 Class Project
 -------------
@@ -18,3 +20,5 @@ Student Presentations
 
 - [Requirements](Presentations)
 - [Topics](Presentation Topics)
+
+Homework

@@ -18,7 +18,7 @@ Student Community Center 2103
 
 **Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
 
-Office Hours: TBD
+Office Hours: by appointment
 
 ###### TA
 
@@ -28,7 +28,9 @@ Office Hours: TBD
 
 ###### Questions
 
-Please use Canvas for general questions about course material. Students are also encouraged to use it a discussion forum.
+Please use the Discussion section of [Canvas](https://canvas.ucdavis.edu/courses/42328) for general questions about course material. Students are also encouraged to use it for general class discussion.
+
+Please include **DES 37** in the subject line of any email sent to the instructor or TA.
 
 #### Course description
 
