@@ -35,7 +35,7 @@
 
 ###### Assign
 
-- Homework 1 (Processing Handbook Ch. 3 Exercises #4 and #5, submit on Canvas)
+- Homework 1  &rarr; Processing Handbook Ch. 3 Exercises #4 and #5, submit on Canvas
 - [Studio 1: Draw It](https://canvas.ucdavis.edu/courses/42328/assignments)
 
 ##### Wednesday, September 28
@@ -68,9 +68,9 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapters 4 *(Color)*, 5 *(Variables)*, 6 *(Flow)*, 7 *(Interactivity)*
-- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 3, 4, and 5
-- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapter 3, 4, and 5
+- Read / Processing Handbook: Chapters 4 *(Color)*, 5 *(Variables)*, 6 *(Flow)*
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 4 *(Variables)*, and 5 *(Conditionals)*
+- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapter 4, and 5
 
 ###### Assign
 
@@ -102,18 +102,33 @@
 
 ###### Submit
 
-- Due / Paper sketches for Studio 3
+- Due+Share / Studio 2
 
 ###### Prepare
 
 - Read / Processing Handbook: Chapter 8 *(Repeat)*
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapter 6
-- Preview / [Examples](http://learningprocessing.com/examples/) for Chapter 6
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 6 *(Loops)*
+- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapter 6
 
 ###### Assign
 
 - Homework 3
 - Studio 3: eQuilt
+
+##### Wednesday, October 12
+
+###### Submit
+
+- Due / Homework 3
+- Due / Paper sketches for Studio 3
+
+###### Studio
+
+- Code / Studio 3
+
+###### Student Presentations
+
+- TBD
 
 ---
 
@@ -121,17 +136,104 @@
 
 ### Random, Transform, Functions
 
+##### Monday, October 17
+
+###### Submit
+
+- Due+Share / Studio 3
+
+###### Prepare
+
+- Read / Processing Handbook: Chapter 21 (*Random*), Ch. 14 (*Transform*), Ch. 24 (*Functions*) + [2D Transformations Tutorial](https://processing.org/tutorials/transform2d/)
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
+- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapter 7
+
+###### Assign
+
+- Homework 4
+- Studio 4: Functions Create Form
+
+##### Wednesday, October 19
+
+###### Submit
+
+- Due / Homework 4
+- Due / Paper sketches for Studio 4
+
+###### Studio
+
+- Code / Studio 4
+
+###### Student Presentations
+
+- TBD
+
 ---
 
 ## Week 6
 
-### Arrays, Interactivity
+### Interactivity, Arrays
+
+##### Monday, October 24
+
+###### Submit
+
+- Due+Share / Studio 4
+
+###### Prepare
+
+- Read / Processing Handbook: Chapter 7 (*Interactivity*), 28 (*Arrays*)
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 3 (*Interaction*), 9 (*Arrays*)
+- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapters 3, 9
+
+###### Assign
+
+- Homework 5
+- Studio 5: Interactive Fortunes
+
+##### Wednesday, October 26
+
+###### Submit
+
+- Due / Homework 5
+- Due / Paper sketches for Studio 5
+
+###### Studio
+
+- Code / Studio 5
+
+###### Student Presentations
+
+- TBD
 
 ---
 
 ## Week 7
 
 ### Objects, Text
+
+##### Monday, October 31
+
+###### Submit
+
+- Due+Share / Studio 5
+
+###### Prepare
+
+- Read / Processing Handbook: Chapters 25 (*Objects*) and Chapter 11 (*Text*) and 12 (*Typography*)
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 (*Objects*), 17 (*Text*)
+- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
+
+###### Assign
+
+- Final Project
+
+##### Wednesday, November 2
+
+###### Studio
+
+- Generative Design
+
 
 ---
 
@@ -143,19 +245,17 @@
 
 ## Week 9
 
-### Generative Design
+### Generative Design (ctd.)
 
 ---
 
 ## Week 10
 
-### Interactive Design
+### Interactive Design (ctd.)
 
 --
 
 ## Week 11
 
-### Interactive Design
+### Interactive Design (ctd.)
 
-
-*(
