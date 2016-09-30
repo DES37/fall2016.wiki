@@ -54,11 +54,11 @@ This course is a combination of lecture/discussion and studio/workshop. There ar
 #### Required Text
 
 - [Processing: A Programming Handbook for Visual Designers and Artists
-(2nd Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry / available to campus users [electronically](http://ieeexplore.ieee.org/servlet/opac?bknumber=7008153)
+(2nd Edition)](https://processing.org/handbook/) by Casey Reas and Ben Fry (available to campus users [electronically](http://ieeexplore.ieee.org/servlet/opac?bknumber=7008153))
 
 #### Recommended Texts
 
-- [Learning Processing](http://learningprocessing.com/) (2nd Edition) by [Dan Shiffman](http://shiffman.net/) / available to campus users  electronically (see also his [Examples](http://learningprocessing.com/examples/) and [Videos](http://learningprocessing.com/videos/))
+- [Learning Processing](http://learningprocessing.com/) (2nd Edition) by [Dan Shiffman](http://shiffman.net/) (available to campus users [electronically](http://www.sciencedirect.com/science/book/9780123944436)) + associated [Examples](http://learningprocessing.com/examples/) and [Videos](http://learningprocessing.com/videos/)
 
 - [Make: Getting Started with Processing](http://www.makershed.com/products/getting-started-with-processing-2nd-edition) by Casey Reas and Ben Fry
 
