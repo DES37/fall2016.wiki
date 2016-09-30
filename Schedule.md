@@ -35,14 +35,14 @@
 
 ###### Assign
 
-- Homework 1  &rarr; Processing Handbook Ch. 3 Exercises #4 and #5, submit on Canvas
+- Homework 1  &rarr; *Processing Handbook* Ch. 3 Exercises #4 and #5
 - [Studio 1: Draw It](https://canvas.ucdavis.edu/courses/42328/assignments)
 
 ##### Wednesday, September 28
 
 ###### Submit
 
-- Due / Homework 1
+- Due / Homework 1 (submit on Canvas)
 - Due / Paper sketches for Studio 1
 
 ###### Studio
@@ -74,14 +74,14 @@
 
 ###### Assign
 
-- Homework 2
+- Homework 2 &rarr; *Processing Handbook* Ch. 4 Exercise #1, 2, 3, 4, 5; Ch. 5 Exercises #2, 3, 4, 5; Ch. 6 Exercises #2, 4, 5
 - Studio 2: Free Patterns
 
 ##### Wednesday, October 5
 
 ###### Submit
 
-- Due / Homework 2
+- Due / Homework 2 (submit on Canvas)
 - Due / Paper sketches for Studio 2
 
 ###### Studio
@@ -144,8 +144,8 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 21 (*Random*), Ch. 14 (*Transform*), Ch. 24 (*Functions*) + [2D Transformations Tutorial](https://processing.org/tutorials/transform2d/)
-- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 7 (*Functions*)
+- Read / Processing Handbook: Chapter 21 *(Random)*, Ch. 14 *(Transform)*, Ch. 24 *(Functions)* + [2D Transformations Tutorial](https://processing.org/tutorials/transform2d/)
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 7 *(Functions)*
 - Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapter 7
 
 ###### Assign
@@ -182,8 +182,8 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 7 (*Interactivity*), 28 (*Arrays*)
-- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 3 (*Interaction*), 9 (*Arrays*)
+- Read / Processing Handbook: Chapter 7 *(Interactivity)*, 28 *(Arrays)*
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 3 *(Interaction)*, 9 *(Arrays)*
 - Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapters 3, 9
 
 ###### Assign
@@ -220,8 +220,8 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapters 25 (*Objects*) and Chapter 11 (*Text*) and 12 (*Typography*)
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 (*Objects*), 17 (*Text*)
+- Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)*
+- Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 *(Objects)*, 17 *(Text)*
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
 
 ###### Assign
