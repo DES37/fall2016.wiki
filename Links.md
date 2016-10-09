@@ -25,6 +25,7 @@ Help
 ----
 
 - [25 life-saving tips for processing](https://amnonp5.wordpress.com/2012/01/28/25-life-saving-tips-for-processing/)
+- [Common Errors (Processing Wiki)](Syllabus.md)
 
 
 Classes

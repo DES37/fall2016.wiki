@@ -26,7 +26,7 @@ ahead of time. Do not go over time!__
 
 ## Presentation Advice
 
-The following list was extracted and modified based on Mike Splane's PowerPoint Presentation Advice:
+The following list was extracted and modified based on [Mike Splane's PowerPoint Presentation Advice](http://bus91l.altervista.org/Ideas/PresentationTips.htm):
 
 #### Structure
 
