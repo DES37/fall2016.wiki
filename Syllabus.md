@@ -100,7 +100,7 @@ You will receive feedback on your progress in the form of grades, verbal critiqu
 
 ##### {HOMEWORK}
 
-Homework is due at the start of class and is to be submitted on paper.
+Homework is due at the start of class and is to be submitted electronically on Canvas.
 
 ##### {STUDIOS}
 
