@@ -16,6 +16,13 @@
 
 ### Introductions, Syllabus, Student Survey
 
+##### Wednesday, September 21
+
+###### Assign
+
+- [Student Survey](https://docs.google.com/document/d/1QhRO8gNxiyCTkEqtu7UNc6P7xG0ktKFYhlgENR7ncm4/edit?usp=sharing)
+- [Response Paper](https://docs.google.com/document/d/1d1frrNxNUOu-xvPt7E50cot5g3AUB0lXSH13GziHyNs/edit?usp=sharing)
+
 ## Week 2
 
 ### Introduction to Processing
@@ -24,8 +31,8 @@
 
 ###### Submit
 
-- Due / [Student Survey](https://docs.google.com/document/d/1QhRO8gNxiyCTkEqtu7UNc6P7xG0ktKFYhlgENR7ncm4/edit?usp=sharing)
-- Due+Share / [Response Paper](https://docs.google.com/document/d/1d1frrNxNUOu-xvPt7E50cot5g3AUB0lXSH13GziHyNs/edit?usp=sharing)
+- Due / Student Survey
+- Due+Share / Response Paper
 
 ###### Prepare
 
@@ -241,21 +248,72 @@
 
 ### Libraries, Generative Design
 
+##### Monday, November 7
+
+###### Studio
+
+- Generative Design
+
+##### Wednesday, November 9
+
+###### Studio
+
+- Generative Design
+
 --
 
 ## Week 9
 
 ### Generative Design (ctd.)
 
+##### Monday, November 14
+
+###### Studio
+
+- Interactive Design
+
+##### Wednesday, November 16
+
+###### Studio
+
+- Interactive Design
+
+
 ---
 
 ## Week 10
 
-### Interactive Design (ctd.)
+### Interactive Design
+
+##### Monday, November 21
+
+###### Studio
+
+- Interactive Design
+
+##### Wednesday, November 23
+
+###### Studio
+
+- Interactive Design
+
 
 --
 
 ## Week 11
 
 ### Interactive Design (ctd.)
+
+##### Monday, November 28
+
+###### Studio
+
+- Interactive Design
+
+##### Wednesday, November 30
+
+###### Studio
+
+- Interactive Design
+
 
