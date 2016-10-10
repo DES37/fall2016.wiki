@@ -35,7 +35,7 @@
 
 ###### Assign
 
-- Homework 1  &rarr; *Processing Handbook* Ch. 3 Exercises #4 and #5
+- [Homework 1](https://canvas.ucdavis.edu/courses/42328/assignments/16604)
 - [Studio 1: Draw It](https://canvas.ucdavis.edu/courses/42328/assignments/16599)
 
 ##### Wednesday, September 28
@@ -74,7 +74,7 @@
 
 ###### Assign
 
-- Homework 2 &rarr; *Processing Handbook* Ch. 4 Exercise #1, 2, 3, 4, 5; Ch. 5 Exercises #2, 3, 4, 5; Ch. 6 Exercises #2, 4, 5
+- [Homework 2](https://canvas.ucdavis.edu/courses/42328/assignments/18155)
 - [Studio 2: Free Patterns](https://canvas.ucdavis.edu/courses/42328/assignments/18030)
 
 ##### Wednesday, October 5
@@ -112,7 +112,7 @@
 
 ###### Assign
 
-- Homework 3
+- [Homework 3](https://canvas.ucdavis.edu/courses/42328/assignments/18160)
 - Studio 3: eQuilt
 
 ##### Wednesday, October 12
