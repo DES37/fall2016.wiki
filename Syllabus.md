@@ -24,7 +24,7 @@ Office Hours: by appointment
 
 **Juran Zhang** ([jurzhang@ucdavis.edu](mailto:jurzhang@ucdavis.edu))
 
-Office Hours: TBD
+Office Hours: Monday's / noon-1pm / 207 Cruess
 
 ###### Questions
 
