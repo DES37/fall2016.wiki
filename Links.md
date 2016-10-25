@@ -2,7 +2,7 @@ Official Links
 --------------
 
 - [Processing](https://processing.org/) + 
-[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/)
+[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/) / [wiki](https://github.com/processing/processing/wiki)
 
 
 Books
@@ -36,6 +36,7 @@ Classes
 - [Introduction to Programming for the Visual Arts with p5.js @ Kadenze](https://www.kadenze.com/courses/introduction-to-programming-for-the-visual-arts-with-p5-js-iii)
 - [Intro to JS: Drawing & Animation @ Khan Academy](https://www.khanacademy.org/computing/computer-programming/programming)  
 The [New Program](https://www.khanacademy.org/computer-programming/new/pjs) editor provides a nice quick reference / examples for many functions.
+- [CSE 120: Computer Science Principles](https://canvas.uw.edu/courses/1039396) @ UW by Susan Evans
 
 
 Inspiration
@@ -47,6 +48,12 @@ Inspiration
 - [Creative Applications Network](http://www.creativeapplications.net/)
 - [Eyeo Festival](http://eyeofestival.com/)
 - [Hi-Fructose](http://hifructose.com/)
+
+###### People/Institutes/Centers
+
+- [The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon University](http://studioforcreativeinquiry.org/)
+- [Theo Watson](http://www.theowatson.com/) and his company [design I/O](http://design-io.com/)] / interactive installations
+- [Aaron Koblin](http://www.aaronkoblin.com/)
 
 
 Design

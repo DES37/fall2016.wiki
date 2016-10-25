@@ -120,7 +120,7 @@
 ###### Assign
 
 - [Homework 3](https://canvas.ucdavis.edu/courses/42328/assignments/18160)
-- Studio 3: eQuilt
+- [Studio 3: eQuilt](https://canvas.ucdavis.edu/courses/42328/assignments/19150)
 
 ##### Wednesday, October 12
 
@@ -132,10 +132,6 @@
 ###### Studio
 
 - Code / Studio 3
-
-###### Student Presentations
-
-- TBD
 
 ---
 
@@ -164,16 +160,12 @@
 
 ###### Submit
 
-- Due / Homework 4
+- Due / Homework 4 (&rarr; due Friday)
 - Due / Paper sketches for Studio 4
 
 ###### Studio
 
 - Code / Studio 4
-
-###### Student Presentations
-
-- TBD
 
 ---
 
@@ -195,23 +187,19 @@
 
 ###### Assign
 
-- Homework 5
-- Studio 5: Interactive Fortunes
+- [Homework 5](https://canvas.ucdavis.edu/courses/42328/assignments/18165)
+- [Studio 5: Interactive Fortunes](https://canvas.ucdavis.edu/courses/42328/assignments/19178)
 
 ##### Wednesday, October 26
 
 ###### Submit
 
-- Due / Homework 5
+- Due / Homework 5 (&rarr; due Friday)
 - Due / Paper sketches for Studio 5
 
 ###### Studio
 
 - Code / Studio 5
-
-###### Student Presentations
-
-- TBD
 
 ---
 
@@ -221,25 +209,22 @@
 
 ##### Monday, October 31
 
-###### Submit
-
-- Due+Share / Studio 5
-
 ###### Prepare
 
 - Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)*
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 *(Objects)*, 17 *(Text)*
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
 
-###### Assign
-
-- Final Project
 
 ##### Wednesday, November 2
 
-###### Studio
+###### Submit
 
-- Generative Design
+- Due+Share / Studio 5
+
+###### Assign
+
+- Final Project
 
 
 ---
