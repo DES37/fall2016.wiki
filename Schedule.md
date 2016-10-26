@@ -245,7 +245,14 @@
 
 ###### Student Presentations
 
-- TBD
+- Bajaj, Nitin / Alan Turing
+- Chen, Jamie / Nancy Burson
+- Gadea, Brian / Ars Electronica
+- Kakalia, Sanaea / Alan Kay
+- Lambros, Emelia / Computer Graphics in Tron (Ken Perlin)
+- Song, Manlin / ?
+- Tom, Karissa / E.A.T. (Pepsi-Cola Pavilion - World Expo Osaka, 1970)
+- Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 ##### Wednesday, November 9
 

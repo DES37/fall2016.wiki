@@ -16,13 +16,13 @@ Student Community Center 2103
 
 ###### Instructor
 
-**Spencer Mathews** ([samathews@ucdavis.edu](mailto:samathews@ucdavis.edu))
+**Spencer Mathews**, samathews at ucdavis dot edu
 
 Office Hours: by appointment
 
 ###### TA
 
-**Juran Zhang** ([jurzhang@ucdavis.edu](mailto:jurzhang@ucdavis.edu))
+**Juran Zhang**, jurzhang at ucdavis dot edu
 
 Office Hours: Monday's / noon-1pm / 207 Cruess
 
