@@ -2,8 +2,9 @@
 
 Welcome to the Fall 2016 wiki!
 
-- [Class Syllabus](Syllabus)
+
 - [Class Schedule](Schedule)
-- [Assignments](Assignments)
-- [Links of Interest](Links)
 - [Canvas](https://canvas.ucdavis.edu/courses/42328)
+- [Class Syllabus](Syllabus)
+- [Links of Interest](Links)
+
