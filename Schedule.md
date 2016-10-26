@@ -160,7 +160,7 @@
 
 ###### Submit
 
-- Due / Homework 4 (&rarr; due Friday)
+- Due / Homework 4 &rarr; due Friday
 - Due / Paper sketches for Studio 4
 
 ###### Studio
@@ -181,7 +181,7 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapter 7 *(Interactivity)*, 28 *(Arrays)*
+- Read / Processing Handbook: Chapter 7 *(Interactivity)*, 28 *(Arrays)* &rarr; we will begin Interactivity on 10/19
 - Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapter 3 *(Interaction)*, 9 *(Arrays)*
 - Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapters 3, 9
 
@@ -194,7 +194,7 @@
 
 ###### Submit
 
-- Due / Homework 5 (&rarr; due Friday)
+- Due / Homework 5 &rarr; due Friday
 - Due / Paper sketches for Studio 5
 
 ###### Studio
@@ -211,15 +211,19 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)*
+- Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)* &rarr; we will begin these topics on 10/26 since they are needed for Studio 5
 - Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 *(Objects)*, 17 *(Text)*
 - Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
 
+###### Assign
+
+- Homework 6
 
 ##### Wednesday, November 2
 
 ###### Submit
 
+- Due / Homework 6 &rarr; due Friday
 - Due+Share / Studio 5
 
 ###### Assign
@@ -238,6 +242,10 @@
 ###### Studio
 
 - Generative Design
+
+###### Student Presentations
+
+- TBD
 
 ##### Wednesday, November 9
 
