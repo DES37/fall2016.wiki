@@ -192,6 +192,10 @@
 
 ##### Wednesday, October 26
 
+###### Test
+
+- Quiz 1
+
 ###### Submit
 
 - Due / Homework 5 &rarr; due Friday
