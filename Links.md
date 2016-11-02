@@ -1,20 +1,22 @@
 Official Links
 --------------
 
-- [Processing](https://processing.org/) + 
-[Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/) / [wiki](https://github.com/processing/processing/wiki)
+- [Processing](https://processing.org/) + [Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/) / [wiki](https://github.com/processing/processing/wiki)
+
+    Note: The Examples are directly available in the Processing IDE: Files&rarr;Examples...&rarr;Add Examples...&rarr;Processing Handbook
 
 
 Books
 -----
 
-- [The Nature of Code](http://natureofcode.com/book/book/) + [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) 
+- [The Nature of Code](http://natureofcode.com/book/) + [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) / [Videos](https://www.youtube.com/user/shiffman/playlists?flow=list&view=50&shelf_id=6)
 
 
 Videos
 ------
 
 - [Processing Live Hour of Code](https://youtu.be/27OPaNaeXMA)
+- Shiffman: [Coding Rainbow](http://codingrainbow.com/), [Coding Challenges](https://www.youtube.com/watch?v=17WoOqgXsRM&list=PLRqwX-V7Uu6ZiZxtDDRCi6uhfTH4FilpH)
 - [A Brief Introduction to Debugging](https://vimeo.com/channels/debugging)
 - [How To Draw With Code | Casey Reas](https://youtu.be/_8DMEHxOLQE)
 - [2D Animation & Interaction (The Imaginary Institute)](https://imaginary-institute.com/scheduleenroll.php) + [Technical Reports](https://imaginary-institute.com/resources.php)
@@ -37,6 +39,7 @@ Classes
 - [Intro to JS: Drawing & Animation @ Khan Academy](https://www.khanacademy.org/computing/computer-programming/programming)  
 The [New Program](https://www.khanacademy.org/computer-programming/new/pjs) editor provides a nice quick reference / examples for many functions.
 - [CSE 120: Computer Science Principles](https://canvas.uw.edu/courses/1039396) @ UW by Susan Evans
+- [Programming from A to Z](http://shiffman.net/a2z/)
 
 
 Inspiration

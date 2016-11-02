@@ -215,13 +215,13 @@
 
 ###### Prepare
 
-- Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)* &rarr; we will begin these topics on 10/26 since they are needed for Studio 5
-- Watch / [Videos](http://learningprocessing.com/videos/) for Chapters 8 *(Objects)*, 17 *(Text)*
-- Preview / [Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
+- Read / Processing Handbook: Chapters 25 *(Objects)* and Chapter 11 *(Text)* and 12 *(Typography)* + [Objects Tutorial](https://processing.org/tutorials/objects/) &rarr; we will begin these topics on 10/26 since they are needed for Studio 5
+- Watch / [Shiffman Videos](http://learningprocessing.com/videos/) for Chapters 8 *(Objects)*, 17 *(Text)*
+- Preview / [Shiffman Examples](http://learningprocessing.com/examples/) for Chapters 8, 17
 
-###### Assign
+###### Studio
 
-- Homework 6
+- Code / Studio 5
 
 ##### Wednesday, November 2
 
@@ -232,8 +232,7 @@
 
 ###### Assign
 
-- Final Project
-
+- Homework 6
 
 ---
 
@@ -242,10 +241,6 @@
 ### Libraries, Generative Design
 
 ##### Monday, November 7
-
-###### Studio
-
-- Generative Design
 
 ###### Student Presentations
 
