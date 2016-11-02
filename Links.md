@@ -62,4 +62,5 @@ Inspiration
 Design
 ------
 
+- [Awesome Design](https://github.com/gztchan/awesome-design)
 - [Google Design @ Medium](https://medium.com/google-design)

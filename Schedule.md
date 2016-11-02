@@ -230,10 +230,6 @@
 - Due / Homework 6 &rarr; due Friday
 - Due+Share / Studio 5
 
-###### Assign
-
-- Homework 6
-
 ---
 
 ## Week 8
@@ -242,22 +238,30 @@
 
 ##### Monday, November 7
 
+###### Assign
+
+- Homework 6
+- Final Project
+
 ###### Student Presentations
 
-- Bajaj, Nitin / Alan Turing
 - Chen, Jamie / Nancy Burson
-- Gadea, Brian / Ars Electronica
-- Kakalia, Sanaea / Alan Kay
-- Lambros, Emelia / Computer Graphics in Tron (Ken Perlin)
-- Song, Manlin / ?
+- Song, Manlin / Semiconductor (the artist group)
 - Tom, Karissa / E.A.T. (Pepsi-Cola Pavilion - World Expo Osaka, 1970)
-- Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 ##### Wednesday, November 9
 
 ###### Studio
 
 - Generative Design
+
+###### Student Presentations
+
+- Bajaj, Nitin / Alan Turing
+- Gadea, Brian / Ars Electronica
+- Kakalia, Sanaea / Alan Kay
+- Lambros, Emelia / Computer Graphics in Tron (Ken Perlin)
+- Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 --
 
