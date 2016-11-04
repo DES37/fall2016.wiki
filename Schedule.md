@@ -225,10 +225,14 @@
 
 ##### Wednesday, November 2
 
+###### Studio
+
+- Code / Studio 5
+
 ###### Submit
 
 - Due / Homework 6 &rarr; due Friday
-- Due+Share / Studio 5
+- Due+Share / Studio 5 &rarr; due Friday
 
 ---
 
@@ -248,6 +252,7 @@
 - Chen, Jamie / Nancy Burson
 - Song, Manlin / Semiconductor (the artist group)
 - Tom, Karissa / E.A.T. (Pepsi-Cola Pavilion - World Expo Osaka, 1970)
+- Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 ##### Wednesday, November 9
 
@@ -261,7 +266,6 @@
 - Gadea, Brian / Ars Electronica
 - Kakalia, Sanaea / Alan Kay
 - Lambros, Emelia / Computer Graphics in Tron (Ken Perlin)
-- Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 --
 
@@ -296,10 +300,7 @@
 
 ##### Wednesday, November 23
 
-###### Studio
-
-- Interactive Design
-
+- NO CLASS
 
 --
 
