@@ -244,8 +244,7 @@
 
 ###### Assign
 
-- Homework 6
-- Final Project
+- Final Project Part 1: Generative Design
 
 ###### Student Presentations
 
@@ -255,6 +254,11 @@
 - Wheaton, Taylor / Cybernetic Serendipity (Institute of Contemporary Arts London)
 
 ##### Wednesday, November 9
+
+###### Submit
+
+- Due / Generative Design Brainstorm (paper submit)
+- Due / Generative Design Moodboard (paper submit)
 
 ###### Studio
 
@@ -275,16 +279,25 @@
 
 ##### Monday, November 14
 
+###### Submit
+
+- Due / Generative Design Summary Paper
+- Due / Generative Design Plain+Graph Paper Sketches+Pseudocode
+- Due / Generative Design Iteration 1
+
 ###### Studio
 
-- Interactive Design
+- Generative Design
 
 ##### Wednesday, November 16
 
+###### Submit
+
+- Due / Generative Design Iteration 2
+
 ###### Studio
 
-- Interactive Design
-
+- Generative Design
 
 ---
 
@@ -294,9 +307,14 @@
 
 ##### Monday, November 21
 
-###### Studio
+###### Submit
 
-- Interactive Design
+- Due / Generative Design Iteration 3
+- Critique / Generative Design
+
+###### Assign
+
+- Final Project Part 2: Interactive Design
 
 ##### Wednesday, November 23
 
