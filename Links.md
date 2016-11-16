@@ -1,7 +1,7 @@
 Official Links
 --------------
 
-- [Processing](https://processing.org/) + [Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/) / [wiki](https://github.com/processing/processing/wiki)
+- [Processing](https://processing.org/) + [Reference](https://processing.org/reference/) / [Environment](https://www.processing.org/reference/environment/) / [Tutorials](https://www.processing.org/tutorials/) / [Examples](https://www.processing.org/examples/) / [javadocs](http://processing.github.io/processing-javadocs/core/) / [Wiki](https://github.com/processing/processing/wiki) / [Forum](https://forum.processing.org/two/)
 
     Note: The Examples are directly available in the Processing IDE: Files&rarr;Examples...&rarr;Add Examples...&rarr;Processing Handbook
 
@@ -9,7 +9,10 @@ Official Links
 Books
 -----
 
-- [The Nature of Code](http://natureofcode.com/book/) + [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) / [Videos](https://www.youtube.com/user/shiffman/playlists?flow=list&view=50&shelf_id=6)
+- [*The Nature of Code*](http://natureofcode.com/book/) (2012) by Dan Shiffman is excellent and web version is available free. See also associated [Examples](https://github.com/shiffman/The-Nature-of-Code-Examples) and [Videos](https://www.youtube.com/user/shiffman/playlists?flow=list&view=50&shelf_id=6)
+- [*Generative Art: A Practical Guide Using Processing*](http://zenbullets.com/book.php) (2011) by [Matt Pearson](http://www.zenbullets.com/) is a basic introduction. Sample chapters available: [Introduction](https://manning-content.s3.amazonaws.com/download/c/85bbb4d-ee4f-46d2-9bc1-03b6f23b231f/GenArt-Sample-Intro.pdf), [Chapter 1](https://manning-content.s3.amazonaws.com/download/c/f2d181c-61a5-4759-b61d-71d913134a23/GenArt-Sample-Chapter-1.pdf), [Chapter 6](https://manning-content.s3.amazonaws.com/download/1/bdc9665-8750-4d14-81ad-f215accbb898/GenArt-Sample-Chapter-6.pdf), [Rotational Drawing (article)](http://freecontent.manning.com/wp-content/uploads/rotational-drawing.pdf), as well as [Source Code](https://manning-content.s3.amazonaws.com/download/a/326b88e-7862-4d88-9bfa-13b38b0d6050/GenArt_source_code.zip). See [Abandoned Art](http://abandonedart.org/) for more Processing experiments.
+- *Algorithms for Visual Design Using the Processing Language* (2009) by Kostas Terzidis is a little dated (uses Processing version 1) but covers some advanced topics, and is available [free](https://archive.org/details/algorithms-for-visual-design-using-the-processing-language) on archive.
+
 
 
 Videos
@@ -57,6 +60,14 @@ Inspiration
 - [The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon University](http://studioforcreativeinquiry.org/)
 - [Theo Watson](http://www.theowatson.com/) and his company [design I/O](http://design-io.com/)] / interactive installations
 - [Aaron Koblin](http://www.aaronkoblin.com/)
+
+###### Publications
+
+- [Leonardo](http://www.leonardo.info/)
+
+###### Generative Art
+
+- [Philip Galanter](http://philipgalanter.com/) has excellent [articles](http://philipgalanter.com/research/) and [links](http://philipgalanter.com/resources/) related to generative art.
 
 
 Design
