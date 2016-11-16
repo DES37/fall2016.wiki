@@ -51,14 +51,14 @@ Inspiration
 - [OpenProcessing](http://www.openprocessing.org/)
 - [Studio SketchPad](http://studio.sketchpad.cc/)
 - [DevArt](https://devart.withgoogle.com/)
-- [Creative Applications Network](http://www.creativeapplications.net/)
+- [Creative Applications Network](http://www.creativeapplications.net/) posts about [Processing](http://www.creativeapplications.net/category/processing/)
 - [Eyeo Festival](http://eyeofestival.com/)
 - [Hi-Fructose](http://hifructose.com/)
 
 ###### People/Institutes/Centers
 
 - [The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon University](http://studioforcreativeinquiry.org/)
-- [Theo Watson](http://www.theowatson.com/) and his company [design I/O](http://design-io.com/)] / interactive installations
+- [Theo Watson](http://www.theowatson.com/) and his company [design I/O](http://design-io.com/) / interactive installations
 - [Aaron Koblin](http://www.aaronkoblin.com/)
 
 ###### Publications
@@ -67,7 +67,14 @@ Inspiration
 
 ###### Generative Art
 
+- [On Generative Algorithms](http://inconvergent.net/generative/) by Anders Hoff is a great resource for code (Python) and ideas.
+- Jared Tarbell's [Gallery of Computation](http://www.complexification.net/gallery/) includes beautiful examples along with their Processing code.
 - [Philip Galanter](http://philipgalanter.com/) has excellent [articles](http://philipgalanter.com/research/) and [links](http://philipgalanter.com/resources/) related to generative art.
+- [Paul Bourke](http://paulbourke.net/)
+- Evgeny Demidov's [E-notes](http://www.ibiblio.org/e-notes/) is a vast resource of ideas and images (mostly WebGL).
+- [Phyllotaxis](http://www.math.smith.edu/phyllo/) is an excellent site about pattern formation in plants.
+- [Algorithmic Botany](http://algorithmicbotany.org/) offers many [publications](http://algorithmicbotany.org/papers/), including full text of [The Algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/#abop), [Lindenmayer Systems, Fractals, and Plants](http://algorithmicbotany.org/papers/#lsfp) and [Visual Models of Morphogenesis](http://algorithmicbotany.org/vmm-deluxe/).
+- [Nervous System](http://n-e-r-v-o-u-s.com/) is a prolific design studio. Many of their [projects](http://n-e-r-v-o-u-s.com/projects/) include technical descriptions (e.g. [Xylem and Hyphae Algorithms](http://n-e-r-v-o-u-s.com/projects/albums/networks-sketches/) and [Xylem Experiments and Improvements](http://n-e-r-v-o-u-s.com/blog/?p=1218)). Their [blog](http://n-e-r-v-o-u-s.com/blog/) may also be of interest.
 
 
 Design
