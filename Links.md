@@ -30,11 +30,14 @@ Help
 ----
 
 - [25 life-saving tips for processing](https://amnonp5.wordpress.com/2012/01/28/25-life-saving-tips-for-processing/)
-- [Common Errors (Processing Wiki)](Syllabus.md)
+- [Common Errors (Processing Wiki)](https://github.com/processing/processing/wiki/Common-Errors)
+- [Style Guidelines (Processing Wiki)](https://github.com/processing/processing/wiki/Style-Guidelines)
 
 
-Classes
--------
+Education
+---------
+
+###### Classes
 
 - [Fun Programming](http://funprogramming.org/)
 - [Coding for Art](http://www.codingforart.com/)
@@ -44,11 +47,15 @@ The [New Program](https://www.khanacademy.org/computer-programming/new/pjs) edit
 - [CSE 120: Computer Science Principles](https://canvas.uw.edu/courses/1039396) @ UW by Susan Evans
 - [Programming from A to Z](http://shiffman.net/a2z/)
 
+###### Tutorials
+
+- [Happy Coding](http://happycoding.io) (previous version [here](http://staticvoidgames.com/tutorials))
+
 
 Inspiration
 -----------
 
-- [OpenProcessing](http://www.openprocessing.org/)
+- [OpenProcessing](http://www.openprocessing.org/ "Excellent")
 - [Studio SketchPad](http://studio.sketchpad.cc/)
 - [DevArt](https://devart.withgoogle.com/)
 - [Creative Applications Network](http://www.creativeapplications.net/) posts about [Processing](http://www.creativeapplications.net/category/processing/)
@@ -76,9 +83,7 @@ Inspiration
 - [Algorithmic Botany](http://algorithmicbotany.org/) offers many [publications](http://algorithmicbotany.org/papers/), including full text of [The Algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/#abop), [Lindenmayer Systems, Fractals, and Plants](http://algorithmicbotany.org/papers/#lsfp) and [Visual Models of Morphogenesis](http://algorithmicbotany.org/vmm-deluxe/).
 - [Nervous System](http://n-e-r-v-o-u-s.com/) is a prolific design studio. Many of their [projects](http://n-e-r-v-o-u-s.com/projects/) include technical descriptions (e.g. [Xylem and Hyphae Algorithms](http://n-e-r-v-o-u-s.com/projects/albums/networks-sketches/) and [Xylem Experiments and Improvements](http://n-e-r-v-o-u-s.com/blog/?p=1218)). Their [blog](http://n-e-r-v-o-u-s.com/blog/) may also be of interest.
 
-
-Design
-------
+###### Design
 
 - [Awesome Design](https://github.com/gztchan/awesome-design)
 - [Google Design @ Medium](https://medium.com/google-design)
