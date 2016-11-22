@@ -283,7 +283,7 @@
 
 - Due / Generative Design Summary Paper
 - Due / Generative Design Plain+Graph Paper Sketches+Pseudocode
-- Due / Generative Design Iteration 1
+- Due / Generative Design Code Iteration 1
 
 ###### Studio
 
@@ -293,7 +293,7 @@
 
 ###### Submit
 
-- Due / Generative Design Iteration 2
+- Due / Generative Design Code Iteration 2
 
 ###### Studio
 
@@ -309,8 +309,8 @@
 
 ###### Submit
 
-- Due / Generative Design Iteration 3
-- Critique / Generative Design
+- Due / Generative Design Code Iteration 3 (final)
+- Due+Share / Generative Design
 
 ###### Assign
 
@@ -320,7 +320,7 @@
 
 - NO CLASS
 
---
+---
 
 ## Week 11
 
@@ -328,14 +328,22 @@
 
 ##### Monday, November 28
 
+###### Submit
+
+- Due / Interactive Design Brainstorm (paper+digital submit)
+- Due / Interactive Design Moodboard (digital submit)
+- Due / Interactive Design Plain+Graph Paper Sketches+Pseudocode (paper submit)
+- Due / Interactive Design Code Iteration 1 (digital submit)
+
 ###### Studio
 
 - Interactive Design
 
 ##### Wednesday, November 30
 
-###### Studio
+###### Submit
 
-- Interactive Design
-
-
+- Share / Interactive Design Presentation (present 11/30, due digitally Friday 12/2)
+- Due / Interactive Design Layout (paper submit 11/30, final version due digitally Friday 12/2)
+- Due / Interactive Design Code Iteration 2 (due Friday 12/2)
+- Due / Interactive Design Research Summary Paper (due Friday 12/2)
