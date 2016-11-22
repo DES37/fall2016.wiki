@@ -32,6 +32,7 @@ Help
 - [25 life-saving tips for processing](https://amnonp5.wordpress.com/2012/01/28/25-life-saving-tips-for-processing/)
 - [Common Errors (Processing Wiki)](https://github.com/processing/processing/wiki/Common-Errors)
 - [Style Guidelines (Processing Wiki)](https://github.com/processing/processing/wiki/Style-Guidelines)
+- [Collision Detection](http://www.jeffreythompson.org/collision-detection/) is an excellent resource (including Processing code) about the math behind intersecting geometries
 
 
 Education
