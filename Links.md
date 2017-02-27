@@ -62,16 +62,22 @@ Inspiration
 - [Creative Applications Network](http://www.creativeapplications.net/) posts about [Processing](http://www.creativeapplications.net/category/processing/)
 - [Eyeo Festival](http://eyeofestival.com/)
 - [Hi-Fructose](http://hifructose.com/)
+- [Hacking For Artists](http://hackingforartists.com/)
 
 ###### People/Institutes/Centers
 
 - [The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon University](http://studioforcreativeinquiry.org/)
 - [Theo Watson](http://www.theowatson.com/) and his company [design I/O](http://design-io.com/) / interactive installations
 - [Aaron Koblin](http://www.aaronkoblin.com/)
+- [Kyle Phillips](http://haptic-data.com/)
+- [Glenn Marshall](http://butterfly.ie/)
+- [subblue](http://sub.blue/) does great fractal artwork, see also his [old site](http://2008.sub.blue/)
+- [Memo Akten](http://www.memo.tv/category/work/by-type/)
 
 ###### Publications
 
-- [Leonardo](http://www.leonardo.info/)
+- [Leonardo Journal](http://www.leonardo.info/) / [Leonardo Electronic Almanac](http://www.leoalmanac.org/)
+- [*Artforms of Nature*](https://commons.wikimedia.org/wiki/Kunstformen_der_Natur) (1904) by Ernst Haeckel (see some selected panels [here](http://2008.sub.blue/blog/2009/7/18/artforms_of_nature.html))
 
 ###### Generative Art
 
@@ -83,6 +89,10 @@ Inspiration
 - [Phyllotaxis](http://www.math.smith.edu/phyllo/) is an excellent site about pattern formation in plants.
 - [Algorithmic Botany](http://algorithmicbotany.org/) offers many [publications](http://algorithmicbotany.org/papers/), including full text of [The Algorithmic Beauty of Plants](http://algorithmicbotany.org/papers/#abop), [Lindenmayer Systems, Fractals, and Plants](http://algorithmicbotany.org/papers/#lsfp) and [Visual Models of Morphogenesis](http://algorithmicbotany.org/vmm-deluxe/).
 - [Nervous System](http://n-e-r-v-o-u-s.com/) is a prolific design studio. Many of their [projects](http://n-e-r-v-o-u-s.com/projects/) include technical descriptions (e.g. [Xylem and Hyphae Algorithms](http://n-e-r-v-o-u-s.com/projects/albums/networks-sketches/) and [Xylem Experiments and Improvements](http://n-e-r-v-o-u-s.com/blog/?p=1218)). Their [blog](http://n-e-r-v-o-u-s.com/blog/) may also be of interest.
+- [Marcin Ignac](http://marcinignac.com/) does interesting art and visualizations, including the outstanding [Cindermedusa](http://marcinignac.com/projects/cindermedusae/) (see blog post [Cindermedusae - Making Generative Creatures](http://marcinignac.com/blog/cindermedusae-making-generative-creatures/) for example Processing code)
+- [Syntopia](http://blog.hvidtfeldts.net/) has great material, including [Generative Art Links](http://blog.hvidtfeldts.net/index.php/generative-art-links/), and a [Generative Art](http://blog.hvidtfeldts.net/index.php/category/generative-art/) blog category.
+- [Generator.x: Art from code](http://www.generatorx.no/)
+
 
 ###### Design
 
